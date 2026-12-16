@@ -27,3 +27,5 @@ a { color: #0b62d6; overflow-wrap: anywhere; }
   main { padding: 28px 16px 48px; }
   h1 { font-size: 25px; }
 }
+.label { margin: 18px 0 6px; font-size: 15px; color: #6e6e73; }
+@media (prefers-color-scheme: dark) { .label { color: #a1a1a6; } }
